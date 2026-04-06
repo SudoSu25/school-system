@@ -1,0 +1,9 @@
+{
+  "name": "EduForge",
+  "description": "A scalable, multi-tenant School Management and Learning Management System (SMS/LMS) for K-12 schools and academies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
